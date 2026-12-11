@@ -1,0 +1,2 @@
+fastapi==0.116.0
+cryptography==45.0.0

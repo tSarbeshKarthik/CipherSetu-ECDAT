@@ -1,0 +1,15 @@
+fastapi>=0.116,<1
+uvicorn[standard]>=0.35,<1
+python-multipart>=0.0.20,<1
+pydantic>=2.11,<3
+# Optional structural/binary/certificate depth. Core scanning degrades safely when unavailable.
+tree-sitter-language-pack==1.16.1
+lief>=0.17,<1.1
+cryptography>=43,<47
+pytest>=8,<10
+httpx>=0.28,<1
+# CBOM real schema validation (vendored official CycloneDX 1.6 schema, see app/schemas/cyclonedx/ATTRIBUTION.md)
+jsonschema>=4.20,<5
+# Persistence (SQLite by default; PostgreSQL is the target deployment via DATABASE_URL)
+sqlalchemy>=2.0,<3
+psycopg[binary]>=3.1,<4

@@ -1,0 +1,35 @@
+{
+  "expected": [
+    {"path": "python/real_crypto.py", "primitive": "RSA"},
+    {"path": "python/real_crypto.py", "primitive": "SHA-256"},
+    {"path": "python/real_crypto.py", "primitive": "AES"},
+    {"path": "python/ecdh_example.py", "primitive": "ECDH"},
+    {"path": "python/sha1_md5_example.py", "primitive": "SHA-1"},
+    {"path": "python/aes_cbc_example.py", "primitive": "AES"},
+    {"path": "java/CryptoExample.java", "primitive": "AES"},
+    {"path": "java/CryptoExample.java", "primitive": "RSA"},
+    {"path": "java/hmac_ecdh_example.java", "primitive": "HMAC"},
+    {"path": "java/hmac_ecdh_example.java", "primitive": "ECDH"},
+    {"path": "java/digest_signature_example.java", "primitive": "MD5"},
+    {"path": "java/digest_signature_example.java", "primitive": "SHA-1"},
+    {"path": "java/digest_signature_example.java", "primitive": "ECDSA"},
+    {"path": "java/bouncycastle_example.java", "primitive": "SHA-256"},
+    {"path": "java/bouncycastle_example.java", "primitive": "HMAC"},
+    {"path": "java/bouncycastle_example.java", "primitive": "ECDSA"},
+    {"path": "cpp/openssl_example.cpp", "primitive": "AES"},
+    {"path": "cpp/openssl_example.cpp", "primitive": "SHA-256"},
+    {"path": "cpp/hmac_chacha20_example.cpp", "primitive": "CHACHA20"},
+    {"path": "cpp/hmac_chacha20_example.cpp", "primitive": "HMAC"},
+    {"path": "cpp/hmac_chacha20_example.cpp", "primitive": "SHA-256"},
+    {"path": "cpp/ecdsa_ecdh_example.cpp", "primitive": "ECDSA"},
+    {"path": "cpp/ecdsa_ecdh_example.cpp", "primitive": "ECDH"},
+    {"path": "cpp/md5_example.cpp", "primitive": "MD5"}
+  ],
+  "must_not_report": [
+    {"path": "python/fake_mentions.py"},
+    {"path": "python/hard_negative_names.py"},
+    {"path": "java/hard_negative_names.java"},
+    {"path": "cpp/hard_negative_names.cpp"}
+  ]
+}
+
